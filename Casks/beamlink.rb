@@ -1,6 +1,6 @@
 cask "beamlink" do
-  version "0.12.0-beta.74"
-  sha256 "def914d5b4a54cbaee1987538d56363a6f60d5e6dd20bf8c5b04b542d1e086c1"
+  version "0.12.0-beta.75"
+  sha256 "20553094093ec2c6dc2d255be8a698bd03d465815b5d894e63f045ebe10b196c"
 
   url "https://getbeamlink.com/download/BeamLink-#{version}.dmg"
   name "BeamLink"
